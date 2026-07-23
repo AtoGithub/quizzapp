@@ -52,3 +52,15 @@ h1, h2, h3, h4, h5, h6 {
 #root, #__next {
   isolation: isolate;
 }
+
+.correct{
+    background-color: #c8f7c5;
+}
+
+.wrong{
+    background-color: #ffc7c7;
+}
+
+.end-screen{
+    display:none;
+}
